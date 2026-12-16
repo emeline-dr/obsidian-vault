@@ -82,7 +82,7 @@ Un hélicoptère se met en stationnement. Quatre personnes descendent.
 ### La mission
 Casey doit avoir confiance en eux. Elle leur donne une mission d'une certaine importance pour prouver leur valeur.
 
-- Il y a un *marchand* quelque part. Les équipes en parlent mais ils ne le voient que passer, ils ne le retrouvent jamais. La dernière fois qu'il a été vu, c'était près du phare sur la falaise à Sud-Est du complexe hôtelier. Ce sera dangereux mais Casey veut en apprendre plus sur lui.
+- Il y a un *marchand* quelque part. Les équipes en parlent mais ils ne le voient que passer, ils ne le retrouvent jamais. La dernière fois qu'il a été vu, c'était près du phare sur la falaise au Nord du complexe hôtelier. Ce sera dangereux mais Casey veut en apprendre plus sur lui.
 	- Jet d'*1d20*.
 		- 1 à 4 : Rien.
 		- 5 à 8 : 2 (5/7) ou 3 (6/8) zombies normaux.

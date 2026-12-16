@@ -16,7 +16,7 @@ Le reste, le Marchand n'en voudra pas. Tout comme dans le jeu, ce genre d'objets
 
 >[!rule] Jet de résolution
 
-Pour jouer, il faut **2d6** de couleurs différentes.
+Pour jouer, il faut **2d6**.
 
 Pour résoudre une action, il faut lancer **2d6**. Le résultat doit être égal ou inférieur à limite déterminée par les caractéristiques. Chaque action en demande *deux* - AGI + FOR, PER + INT, ... - ou s'il n'y en a qu'une, il faut faire x2. À ce nombre, il faut ajouter le bonus - *ou malus* - de compétence associée, s'il y en a une. Selon la marge de réussite ou d'échec, le MJ a le droit de décider de l'ampleur de l'un ou de l'autre.
 
